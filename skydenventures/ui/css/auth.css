@@ -1,0 +1,16 @@
+/* Sign-in and sign-up screens. */
+.panel{background:var(--card);border-radius:28px;padding:2rem;max-width:440px;width:100%;box-shadow:0 12px 40px rgba(95,15,107,.15)}
+.panel h1{font-size:1.8rem;color:var(--head)}.panel p{color:var(--mute);margin:.4rem 0 0}.panel.wide{max-width:520px}
+#login,#register{min-height:100vh;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:var(--cream)}
+.brand{background:linear-gradient(160deg,#a82aa8 0,#7a1a8a 50%,#5f0f6b 100%);color:#fff;padding:3rem;display:flex;flex-direction:column;justify-content:center;gap:1rem;position:relative;overflow:hidden}
+.brand img{width:120px;height:120px;border-radius:50%}.brand h2{font-size:clamp(2rem,4vw,3.2rem);max-width:14ch}.brand p{max-width:34ch;font-size:1.05rem;margin:0}
+.brand svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:160px;opacity:.3}
+#login .panel,#register .panel{margin:auto;padding:2rem}
+.g3{display:grid;grid-template-columns:1fr 1fr 70px;gap:0 .7rem}
+.pwrow{position:relative}.pwrow input{padding-right:4.5rem}.pwrow button{position:absolute;right:.5rem;top:50%;transform:translateY(-50%);background:none;border:0;color:var(--acc);font-weight:700;cursor:pointer;padding:.4rem}
+.emchip{display:flex;justify-content:space-between;align-items:center;gap:.5rem;background:var(--cream);border-radius:14px;padding:.6rem .9rem;margin-top:1rem;word-break:break-all}
+.emchip button{background:none;border:0;color:var(--acc);font-weight:700;cursor:pointer;flex:none}
+.row2{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap;margin:1rem 0 1.2rem}.row2 .link{margin:0}
+.chk{display:flex;gap:.6rem;align-items:flex-start;text-align:left;font-weight:400;font-size:.9rem;margin:1rem 0 0}.row2 .chk{margin:0}.chk input{width:1.2rem;height:1.2rem;padding:0;flex:none;margin-top:.15rem;accent-color:var(--berry)}
+.chk .link{margin:0;text-decoration:underline}
+@media(max-width:760px){#login,#register{grid-template-columns:1fr}.brand{padding:1.5rem;gap:.6rem}.brand img{width:64px;height:64px}.brand h2{font-size:1.6rem}.brand p,.brand svg{display:none}.panel{box-shadow:none}}

@@ -1,0 +1,4 @@
+/* Design tokens: brand colors and the light and dark themes. */
+:root{--plum:#5f0f6b;--berry:#a0157a;--pink:#ff5fc0;--blush:#ff8fef;--cream:#fbf2fa;--ink:#2a0a2e;--card:#fff;--line:#efd3e6;--mute:#6f4f76;--head:#5f0f6b;--acc:#a0157a;--tint:#f5e6f7}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--cream:#1a0a1e;--ink:#fbe8f5;--card:#27102c;--line:#4a1d51;--mute:#c9a3cf;--head:#ffb0f0;--acc:#ff8fe0;--tint:#36173d}}
+:root[data-theme="dark"]{--cream:#1a0a1e;--ink:#fbe8f5;--card:#27102c;--line:#4a1d51;--mute:#c9a3cf;--head:#ffb0f0;--acc:#ff8fe0;--tint:#36173d}
