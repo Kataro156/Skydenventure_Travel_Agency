@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Skydenventures Travel</title>
+<link rel="icon" href="assets/images/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ui/css/tokens.css">
+<link rel="stylesheet" href="ui/css/base.css">
+<link rel="stylesheet" href="ui/css/components.css">
+<link rel="stylesheet" href="ui/css/header.css">
+<link rel="stylesheet" href="ui/css/hero.css">
+<link rel="stylesheet" href="ui/css/sections.css">
+<link rel="stylesheet" href="ui/css/auth.css">
+<link rel="stylesheet" href="ui/css/admin.css">
+</head>
+<body>
+
+<!-- PUBLIC SITE -->
+<section id="guest">
+<header class="top">
+ <img src="assets/images/logo.png" alt="Skydenventures Travel logo"><b>Skydenventures Travel</b>
+ <span class="who hide" id="gB"></span>
+ <button class="pill-btn" id="gLog"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z"/></svg>Sign in</button>
+ <button class="pill-btn hide" id="gDash">Back to dashboard</button>
+ <button class="pill-btn hide" id="gOut" data-out>Log out</button>
+ <button class="round" id="hb" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ <nav id="menu" class="menu hide" aria-label="Site menu">
+  <button data-go="offers">Offers</button><button data-go="discounts">Discounts</button><button data-go="packages">Packages</button><button data-go="vlog">Vlog</button><hr>
+  <button id="mSign">Sign in</button><button id="mReg">Create an account</button><button id="mDash" class="hide">Back to dashboard</button><button id="mOut" class="hide" data-out>Log out</button>
+ </nav>
+</header>
+<div class="page">
+ <div class="slider" id="slider" aria-roledescription="carousel" aria-label="Featured trips">
+  <div id="slides"></div>
+  <div class="cap" aria-live="off"><h1 id="sT"></h1><p id="sP"></p></div>
+  <div class="cta"><button class="btn light" id="hExp">Explore offers</button><button class="btn" id="hCreate">Create an account</button></div>
+  <div class="dots"><span id="dots" style="display:flex;gap:.5rem"></span><button class="pz" id="pz" aria-label="Pause slideshow">Pause</button></div>
+ </div>
+
+ <section class="blk" id="offers"><span class="chip">OFFERS</span><h2>Trips you can book now</h2><p class="sub">Tap a trip to see what is included, then send us an inquiry.</p><div class="grid" id="gGrid"></div></section>
+
+ <section class="blk" id="discounts"><span class="chip">DISCOUNTS</span><h2>Save on your next trip</h2><p class="sub">Current promos from our team. Mention the promo code when you inquire.</p><div class="dsc" id="dWrap"></div></section>
+
+ <section class="blk" id="packages"><span class="chip">PACKAGES</span><h2>Ready-made travel packages</h2><p class="sub">Stays, tours and transfers bundled into one price. Open a package to see what is included.</p>
+  <div class="trk" id="trk"></div><div class="prog"><i id="progI"></i></div><div class="arr"><button id="pPrev" aria-label="Previous packages">&#8249;</button><button id="pNext" aria-label="Next packages">&#8250;</button></div></section>
+
+ <section class="blk dark" id="vlog"><span class="chip">VLOG</span><h2>Travel stories from our team</h2><p class="sub">Videos and updates from the road, posted by Skydenventures Travel.</p><div class="vl" id="vWrap"></div></section>
+</div>
+<footer>Questions or ready to book? Message us on <a href="https://www.facebook.com/p/Skydenventures-Travel-61581856491387/" target="_blank" rel="noopener noreferrer">Facebook</a>.</footer>
+</section>
+
+<!-- LOGIN -->
+<section id="login" class="hide"><aside class="brand"><img src="assets/images/logo.png" alt="Skydenventures Travel logo"><h2>Your next escape starts here</h2><p>Sign in to send inquiries faster and keep your details ready for the next trip.</p><svg viewBox="0 0 600 160" preserveAspectRatio="none" aria-hidden="true"><path d="M0 160V90l80-60 80 45 70-30 120 70 120-40 130 50v85z" fill="#ff8fef"/></svg></aside>
+<form class="panel" id="lf" autocomplete="off" novalidate>
+<h1 id="lh">Sign in</h1><p>Use your email to continue to Skydenventures Travel.</p>
+<div id="s1"><label for="em">Email</label><input id="em" type="email" autocomplete="username" placeholder="you@email.com"><div class="row2"><label class="chk" for="keep"><input type="checkbox" id="keep"><span>Stay signed in</span></label></div></div>
+<div id="s2" class="hide"><div class="emchip"><span id="who"></span><button type="button" id="chg">Change</button></div><label for="pw">Password</label><div class="pwrow"><input id="pw" type="password" autocomplete="current-password"><button type="button" id="shw" aria-label="Show password">Show</button></div><div class="row2"><span></span><button type="button" class="link" id="forgot">Forgot password?</button></div></div>
+<div class="err" id="er" role="alert"></div>
+<button class="btn" id="lgo" style="width:100%">Next</button>
+<p style="margin:1.2rem 0 0;text-align:center"><button type="button" class="link" id="toReg" style="margin:0">Create an account</button></p>
+<div class="hint"><b>Temporary moderator login (for testing)</b><br>Email: mod@skydenventures.com<br>Password: Sky2026!</div>
+<button type="button" class="link" id="back" style="display:block;margin:1rem auto 0">Back to site</button>
+</form></section>
+
+<!-- REGISTER -->
+<section id="register" class="hide"><aside class="brand"><img src="assets/images/logo.png" alt="Skydenventures Travel logo"><h2>Join Skydenventures</h2><p>Create an account to send inquiries with your details already filled in.</p><svg viewBox="0 0 600 160" preserveAspectRatio="none" aria-hidden="true"><path d="M0 160V90l80-60 80 45 70-30 120 70 120-40 130 50v85z" fill="#ff8fef"/></svg></aside>
+<form class="panel wide" id="rf" autocomplete="off" novalidate><h1>Create your account</h1><p>It takes a minute.</p>
+<div class="g3"><div><label for="r1">First name</label><input id="r1" autocomplete="given-name"></div><div><label for="r2">Last name</label><input id="r2" autocomplete="family-name"></div><div><label for="r3">M.I.</label><input id="r3" maxlength="1"></div></div>
+<label for="r4">Email</label><input id="r4" type="email" autocomplete="email" placeholder="you@email.com">
+<label for="r5">Mobile number</label><input id="r5" type="tel" autocomplete="tel" placeholder="0917 123 4567">
+<label for="r6">Password</label><input id="r6" type="password" autocomplete="new-password" placeholder="At least 8 characters">
+<label for="r7">Confirm password</label><input id="r7" type="password" autocomplete="new-password">
+<label class="chk" for="rt"><input type="checkbox" id="rt"><span>I have read and agree to the <button type="button" class="link" id="tOpen">Terms of Agreement</button>.</span></label>
+<div class="err" id="rer" role="alert"></div>
+<button class="btn" style="width:100%">Create account</button>
+<p style="margin:1rem 0 0;text-align:center">Already have an account? <button type="button" class="link" id="toLog2" style="margin:0">Sign in</button></p>
+<button type="button" class="link" id="back2" style="display:block;margin:1rem auto 0">Back to site</button>
+</form></section>
+
+<!-- MODERATOR -->
+<section id="mod" class="hide">
+<header class="top mod"><img src="assets/images/logo.png" alt=""><b>Skydenventures Travel</b><span class="badge" id="mB">Moderator</span><button class="btn sm" data-out>Sign out</button></header>
+<div class="mod-wrap"><nav class="side" aria-label="Moderator menu">
+ <button class="on" data-v="posts">Offers</button><button data-v="edit" id="newBtn">New offer</button><button data-v="discounts">Discounts</button><button data-v="packages">Packages</button><button data-v="vlogs">Vlog</button><button data-v="slides">Hero slides</button><button data-v="accts">Accounts</button><button id="viewSite">View public site</button></nav>
+<div class="main">
+ <div id="v-posts"><div class="stats"><div class="stat"><b id="s1n">0</b>Total offers</div><div class="stat"><b id="s2n">0</b>Visible to guests</div><div class="stat"><b id="s3n">0</b>Drafts</div></div><h2 class="sec">Manage offers</h2><div class="list" id="mList"></div></div>
+ <form id="v-edit" class="hide"><h2 class="sec" id="fT">New offer</h2><div class="form">
+  <div class="full"><label for="f1">Title</label><input id="f1" required maxlength="60"></div>
+  <div><label for="f2">Destination</label><input id="f2" required></div>
+  <div><label for="f4">Category</label><select id="f4"><option>Beach</option><option>Mountain</option><option>City</option><option>Adventure</option></select></div>
+  <div><label for="f3">Duration (days)</label><input id="f3" type="number" min="1" required></div>
+  <div><label for="f5">Price (₱)</label><input id="f5" type="number" min="0" required></div>
+  <div class="full"><label for="f6">Description</label><textarea id="f6" rows="3" required></textarea></div>
+  <div class="full"><label for="f9">Full details (shown when a guest opens the offer)</label><textarea id="f9" rows="4" placeholder="Inclusions, itinerary, meeting point..."></textarea></div>
+  <div class="full"><label for="f8">Offer picture</label><label class="btn sm alt fbtn">Choose picture<input type="file" id="f8" accept="image/*"></label> <button type="button" class="btn sm alt" id="rmImg">Remove picture</button><img id="pv" class="thumb hide" alt="Selected offer picture"></div>
+  <div class="full"><label for="f7">Visibility</label><select id="f7"><option value="1">Published – guests can see it</option><option value="0">Draft – hidden from guests</option></select></div>
+  <div class="acts"><button class="btn">Save offer</button><button type="button" class="btn alt" id="cancel">Cancel</button></div></div></form>
+ <div id="v-cms" class="hide"><h2 class="sec" id="cH"></h2><p id="cP" style="color:var(--mute);margin:-.8rem 0 1rem"></p><button class="btn" id="cAdd" style="margin-bottom:1rem"></button><div class="list" id="cList"></div></div>
+ <div id="v-slides" class="hide ed"><h2 class="sec">Hero slides</h2><p style="color:var(--mute);margin-top:-.8rem">These 5 pictures slide automatically at the top of the public page.</p><div class="list" id="slList"></div></div>
+ <div id="v-accts" class="hide"><h2 class="sec">Accounts</h2>
+  <form class="form" id="mf" novalidate><div class="full"><b>Add another moderator</b><p style="margin:.2rem 0 0;color:var(--mute)">Give them the temporary password privately. They can then sign in from the same sign-in page.</p></div>
+  <div><label for="m1">Full name</label><input id="m1"></div><div><label for="m2">Email</label><input id="m2" type="email"></div>
+  <div><label for="m3">Temporary password</label><input id="m3" type="password" autocomplete="new-password" placeholder="At least 8 characters"></div><div><label for="m4">Confirm password</label><input id="m4" type="password" autocomplete="new-password"></div>
+  <div class="full err" id="mer" role="alert"></div><div class="acts" style="margin-top:0"><button class="btn">Add moderator</button></div></form>
+  <h3 style="margin:1.6rem 0 .8rem">Moderators</h3><div class="list" id="mAcc"></div>
+  <h3 style="margin:1.6rem 0 .8rem">Registered users</h3><div class="list" id="uAcc"></div></div>
+</div></div></section>
+
+<!-- DIALOGS -->
+<dialog id="dlg"><form id="iq"><h2>Inquire about this trip</h2><p id="iqT" style="color:var(--mute);margin:.3rem 0 0"></p>
+<div class="g3"><div><label for="i1">First name</label><input id="i1" required autocomplete="given-name"></div><div><label for="i2">Last name</label><input id="i2" required autocomplete="family-name"></div><div><label for="i3">M.I.</label><input id="i3" maxlength="1" autocomplete="off"></div></div>
+<label for="i4">Email</label><input id="i4" type="email" required autocomplete="email" placeholder="you@email.com">
+<label for="i5">Mobile number</label><input id="i5" type="tel" required pattern="[0-9+\s\-\(\)]{7,16}" title="Use 7 to 16 digits, for example 0917 123 4567" autocomplete="tel" placeholder="0917 123 4567">
+<div class="stack" style="grid-auto-flow:column;margin-top:1.3rem"><button class="btn">Send inquiry</button><button type="button" class="btn alt" id="iqX">Cancel</button></div></form>
+<div id="iqOk" class="hide" style="text-align:center"><h2>Inquiry sent</h2><p id="iqM" style="color:var(--mute)"></p><button class="btn" id="iqC">Close</button></div></dialog>
+
+<dialog id="tdlg"><h2>Terms of Agreement</h2><ol class="terms">
+<li><b>Using this site.</b> Offers, prices and availability can change. An inquiry is not a confirmed booking until our team confirms it with you.</li>
+<li><b>Your account.</b> Give accurate details and keep your password private. You are responsible for activity under your account.</li>
+<li><b>Your information.</b> We collect your name, email and mobile number to reply to inquiries and manage your account. Only Skydenventures Travel staff can see it, and we do not sell it.</li>
+<li><b>Fair use.</b> Do not send false inquiries, misuse the site, or try to reach areas meant for moderators.</li>
+<li><b>Changes.</b> We may update these terms. Continuing to use the site means you accept the updated terms.</li>
+<li><b>Questions.</b> Message Skydenventures Travel on Facebook.</li></ol>
+<div class="stack" style="grid-auto-flow:column"><button class="btn" id="tOk">I agree</button><button class="btn alt" id="tX">Close</button></div></dialog>
+
+<dialog id="cdlg"><form id="cf" novalidate><h2 id="cT"></h2><div id="cFields"></div>
+<label for="c_file">Picture</label><label class="btn sm alt fbtn">Choose picture<input type="file" id="c_file" accept="image/*"></label> <button type="button" class="btn sm alt" id="c_rm">Remove picture</button><img id="c_pv" class="thumb hide" alt="Selected picture">
+<label for="c_pub">Visibility</label><select id="c_pub"><option value="1">Published – guests can see it</option><option value="0">Draft – hidden from guests</option></select>
+<div class="err" id="cer" role="alert"></div>
+<div class="stack" style="grid-auto-flow:column;margin-top:.6rem"><button class="btn">Save</button><button type="button" class="btn alt" id="cX">Cancel</button></div></form></dialog>
+
+<button class="thm" id="thm" type="button"></button>
+
+<!-- Backend (data and accounts) -->
+<script src="backend/storage.js"></script>
+<script src="backend/seed.js"></script>
+<script src="backend/content.service.js"></script>
+<script src="backend/auth.service.js"></script>
+<!-- UI (screens and behavior) -->
+<script src="ui/js/dom.js"></script>
+<script src="ui/js/helpers.js"></script>
+<script src="ui/js/theme.js"></script>
+<script src="ui/js/art.js"></script>
+<script src="ui/js/site.js"></script>
+<script src="ui/js/hero.js"></script>
+<script src="ui/js/navigation.js"></script>
+<script src="ui/js/inquiry.js"></script>
+<script src="ui/js/auth.js"></script>
+<script src="ui/js/admin.js"></script>
+<script src="ui/js/main.js"></script>
+</body>
+</html>
